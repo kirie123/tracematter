@@ -4,9 +4,9 @@
   "version": "0.1.0",
   "identifier": "io.tracematter.desktop",
   "build": {
-    "beforeDevCommand": "npm run dev",
+    "beforeDevCommand": "npm run legacy:dev",
     "devUrl": "http://localhost:1420",
-    "beforeBuildCommand": "npm run build",
+    "beforeBuildCommand": "npm run legacy:build",
     "frontendDist": "../dist"
   },
   "app": {
